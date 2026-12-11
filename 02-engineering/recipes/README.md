@@ -1,6 +1,6 @@
 # AI system design recipes
 
-A 30-day series. **10 of 30 recipes are out.** A new one is added every day through 30 December, and the cookbook keeps getting updated after that.
+A 30-day series. **11 of 30 recipes are out.** A new one is added every day through 30 December, and the cookbook keeps getting updated after that.
 
 Each recipe is one interview question answered in [the same seven steps](../seven-step-answer.md). Each write-up comes with a [runnable app](../../apps/README.md) that codes the same seven steps.
 
@@ -29,7 +29,7 @@ Sandboxes, permissions, state and who approves what.
 | 08 | [Design a Tool Gateway Between AI Agents and 5,000 Internal Services](2-agents/08-tool-gateway/README.md) | [📖 Read](2-agents/08-tool-gateway/README.md) | [▶ Run](../../apps/08-tool-gateway/README.md) |
 | 09 | [Design an Agent That Reconciles Invoices Against Purchase Orders](2-agents/09-durable-agent-workflows/README.md) | [📖 Read](2-agents/09-durable-agent-workflows/README.md) | [▶ Run](../../apps/09-durable-agent-workflows/README.md) |
 | 10 | [Design Memory for a Sales Copilot Used by 3,000 Reps](2-agents/10-agent-memory/README.md) | [📖 Read](2-agents/10-agent-memory/README.md) | [▶ Run](../../apps/10-agent-memory/README.md) |
-| 11 | Design a Research Assistant That Writes a Cited Brief in 20 Minutes | 📅 Releasing Dec 11 | Dec 11 |
+| 11 | [Design a Research Assistant That Writes a Cited Brief in 20 Minutes](2-agents/11-multi-agent-research/README.md) | [📖 Read](2-agents/11-multi-agent-research/README.md) | [▶ Run](../../apps/11-multi-agent-research/README.md) |
 | 12 | Design Approvals and Undo for an AI Agent That Refunds up to \$5,000 | 📅 Releasing Dec 12 | Dec 12 |
 
 ## Part 3: Serving, latency and cost

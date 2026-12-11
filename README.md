@@ -17,7 +17,7 @@ I'm **Priyanka Vergadia**. I built the outcomes-based forward deployed engineeri
 **Follow my work:** [Substack](https://priyankavergadia.substack.com) · [LinkedIn](https://www.linkedin.com/in/pvergadia/) · [Instagram](https://www.instagram.com/pvergadia) · [X](https://x.com/pvergadia) · [thecloudgirl.dev](https://thecloudgirl.dev)
 
 <!-- status:start -->
-> 📅 **A 30-day series: one new recipe and app every day, 1 to 30 December.** 10 of 30 are out now. I'll keep adding to this cookbook, so ⭐ it and check back.
+> 📅 **A 30-day series: one new recipe and app every day, 1 to 30 December.** 11 of 30 are out now. I'll keep adding to this cookbook, so ⭐ it and check back.
 <!-- status:end -->
 
 ![What makes a top 1% FDE: engineering is the tip of the iceberg, five soft skills sit under the water](assets/top-1-percent-fde-iceberg.png)
@@ -68,7 +68,7 @@ Each recipe is an interview question, answered in seven steps, with an app that 
 | 08 | [Design a Tool Gateway Between AI Agents and 5,000 Internal Services](02-engineering/recipes/2-agents/08-tool-gateway/README.md) | [📖 Read](02-engineering/recipes/2-agents/08-tool-gateway/README.md) | [▶ Run](apps/08-tool-gateway/README.md) |
 | 09 | [Design an Agent That Reconciles Invoices Against Purchase Orders](02-engineering/recipes/2-agents/09-durable-agent-workflows/README.md) | [📖 Read](02-engineering/recipes/2-agents/09-durable-agent-workflows/README.md) | [▶ Run](apps/09-durable-agent-workflows/README.md) |
 | 10 | [Design Memory for a Sales Copilot Used by 3,000 Reps](02-engineering/recipes/2-agents/10-agent-memory/README.md) | [📖 Read](02-engineering/recipes/2-agents/10-agent-memory/README.md) | [▶ Run](apps/10-agent-memory/README.md) |
-| 11 | Design a Research Assistant That Writes a Cited Brief in 20 Minutes | 📅 Releasing Dec 11 | Dec 11 |
+| 11 | [Design a Research Assistant That Writes a Cited Brief in 20 Minutes](02-engineering/recipes/2-agents/11-multi-agent-research/README.md) | [📖 Read](02-engineering/recipes/2-agents/11-multi-agent-research/README.md) | [▶ Run](apps/11-multi-agent-research/README.md) |
 | 12 | Design Approvals and Undo for an AI Agent That Refunds up to \$5,000 | 📅 Releasing Dec 12 | Dec 12 |
 
 ### Part 3: Serving, latency and cost
