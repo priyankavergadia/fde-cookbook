@@ -1,0 +1,105 @@
+# 🧑‍🍳 The FDE Cookbook
+
+**How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes, each with an app you can run, plus the customer skills code won't teach you.**
+
+## 👋 Why listen to me
+
+I'm **Priyanka Vergadia**. I built the outcomes-based forward deployed engineering function for GitHub Copilot, and I've led customer-facing teams for almost 15 years in tech, at Google and Microsoft. Everything in this cookbook comes from that experience.
+
+**Follow my work:** [Substack](https://priyankavergadia.substack.com) · [LinkedIn](https://www.linkedin.com/in/pvergadia/) · [Instagram](https://www.instagram.com/pvergadia) · [X](https://x.com/pvergadia) · [thecloudgirl.dev](https://thecloudgirl.dev)
+
+<!-- status:start -->
+> 📅 **A 30-day series: one new recipe and app every day, 1 to 30 December.** 10 of 30 are out now. I'll keep adding to this cookbook, so ⭐ it and check back.
+<!-- status:end -->
+
+![What makes a top 1% FDE: engineering is the tip of the iceberg, five soft skills sit under the water](assets/top-1-percent-fde-iceberg.png)
+
+## Start here
+
+| | |
+|---|---|
+| 🤔 [**What the heck is an FDE?**](01-what-is-an-fde/README.md) | The role, and why engineering alone isn't enough |
+| 🛠️ [**Half 1: Engineering**](02-engineering/README.md) | The seven-step answer and a 30-day series of recipes |
+| 🤝 [**Half 2: Soft skills**](03-soft-skills/README.md) | Five skills, the CRAZY Method and templates |
+| 🎯 [**Interview prep**](04-interview-prep/README.md) | The five rounds and a four-week plan |
+| 🗺️ [**Roadmap**](05-roadmap/README.md) | 90 days, from wherever you are now |
+
+## Run your first app
+
+No API key, nothing to install. Python 3.9 or newer.
+
+```bash
+cd apps/01-answer-framework
+```
+
+```bash
+python3 app.py
+```
+
+## The recipes
+
+Each recipe is an interview question, answered in seven steps, with an app that codes those same steps. Every recipe that is out has the full write-up.
+
+<!-- recipes:start -->
+### Part 1: Knowledge systems
+
+| # | Recipe | Write-up | App |
+|---|---|---|---|
+| 01 | [Design an AI Assistant for 8,000 Field Technicians](02-engineering/recipes/1-knowledge-systems/01-answer-framework/README.md) | [📖 Read](02-engineering/recipes/1-knowledge-systems/01-answer-framework/README.md) | [▶ Run](apps/01-answer-framework/README.md) |
+| 02 | [Design Search and Q&A Over 10 Million Bank Documents](02-engineering/recipes/1-knowledge-systems/02-enterprise-search-permissions/README.md) | [📖 Read](02-engineering/recipes/1-knowledge-systems/02-enterprise-search-permissions/README.md) | [▶ Run](apps/02-enterprise-search-permissions/README.md) |
+| 03 | [Design a Telecom Support Assistant That Can Issue Credits](02-engineering/recipes/1-knowledge-systems/03-support-assistant-credits/README.md) | [📖 Read](02-engineering/recipes/1-knowledge-systems/03-support-assistant-credits/README.md) | [▶ Run](apps/03-support-assistant-credits/README.md) |
+| 04 | [Design a Pipeline for 200,000 Claim Documents a Day](02-engineering/recipes/1-knowledge-systems/04-document-extraction-review/README.md) | [📖 Read](02-engineering/recipes/1-knowledge-systems/04-document-extraction-review/README.md) | [▶ Run](apps/04-document-extraction-review/README.md) |
+| 05 | [Design Text-to-SQL in Slack for a Retailer's Sales Data](02-engineering/recipes/1-knowledge-systems/05-text-to-sql/README.md) | [📖 Read](02-engineering/recipes/1-knowledge-systems/05-text-to-sql/README.md) | [▶ Run](apps/05-text-to-sql/README.md) |
+| 06 | [Design RAG Ingestion That Never Quotes a Deleted Document](02-engineering/recipes/1-knowledge-systems/06-index-freshness/README.md) | [📖 Read](02-engineering/recipes/1-knowledge-systems/06-index-freshness/README.md) | [▶ Run](apps/06-index-freshness/README.md) |
+
+### Part 2: Agents
+
+| # | Recipe | Write-up | App |
+|---|---|---|---|
+| 07 | [Design a Coding Agent That Fixes Failing CI Runs](02-engineering/recipes/2-agents/07-coding-agent-ci/README.md) | [📖 Read](02-engineering/recipes/2-agents/07-coding-agent-ci/README.md) | [▶ Run](apps/07-coding-agent-ci/README.md) |
+| 08 | [Design a Tool Gateway Between AI Agents and 5,000 Internal Services](02-engineering/recipes/2-agents/08-tool-gateway/README.md) | [📖 Read](02-engineering/recipes/2-agents/08-tool-gateway/README.md) | [▶ Run](apps/08-tool-gateway/README.md) |
+| 09 | [Design an Agent That Reconciles Invoices Against Purchase Orders](02-engineering/recipes/2-agents/09-durable-agent-workflows/README.md) | [📖 Read](02-engineering/recipes/2-agents/09-durable-agent-workflows/README.md) | [▶ Run](apps/09-durable-agent-workflows/README.md) |
+| 10 | [Design Memory for a Sales Copilot Used by 3,000 Reps](02-engineering/recipes/2-agents/10-agent-memory/README.md) | [📖 Read](02-engineering/recipes/2-agents/10-agent-memory/README.md) | [▶ Run](apps/10-agent-memory/README.md) |
+| 11 | Design a Research Assistant That Writes a Cited Brief in 20 Minutes | 📅 Releasing Dec 11 | Dec 11 |
+| 12 | Design Approvals and Undo for an AI Agent That Refunds up to \$5,000 | 📅 Releasing Dec 12 | Dec 12 |
+
+### Part 3: Serving, latency and cost
+
+| # | Recipe | Write-up | App |
+|---|---|---|---|
+| 13 | Design One LLM Gateway for 40 Teams and 3 Model Providers | 📅 Releasing Dec 13 | Dec 13 |
+| 14 | Serve an Open-Weights Model at 2,000 Requests per Second: How Many GPUs? | 📅 Releasing Dec 14 | Dec 14 |
+| 15 | Design a Clinic Phone Agent That Replies Within 800 ms | 📅 Releasing Dec 15 | Dec 15 |
+| 16 | Cut a \$400,000-a-Month Model API Bill in Half Without a Quality Drop | 📅 Releasing Dec 16 | Dec 16 |
+| 17 | Classify and Rewrite 500 Million Product Listings in One Week | 📅 Releasing Dec 17 | Dec 17 |
+| 18 | Add AI to a SaaS Product Without Leaking Data Between 10,000 Customers | 📅 Releasing Dec 18 | Dec 18 |
+
+### Part 4: Evals, safety and governance
+
+| # | Recipe | Write-up | App |
+|---|---|---|---|
+| 19 | Design an Eval System for a Team That Ships Prompts Daily | 📅 Releasing Dec 19 | Dec 19 |
+| 20 | The Assistant Got Worse Last Week: Prove It and Find the Cause | 📅 Releasing Dec 20 | Dec 20 |
+| 21 | Design an Email Assistant That Attackers Can Email | 📅 Releasing Dec 21 | Dec 21 |
+| 22 | Draft Visit Notes From Doctor–Patient Conversations, Safely | 📅 Releasing Dec 22 | Dec 22 |
+| 23 | Decide Which AI Security Patches a Human Reviews | 📅 Releasing Dec 23 | Dec 23 |
+| 24 | Migrate 300 Prompts and 2 Million Users to a New Model | 📅 Releasing Dec 24 | Dec 24 |
+
+### Part 5: In the field
+
+| # | Recipe | Write-up | App |
+|---|---|---|---|
+| 25 | “We Want AI”: Scope a Bank’s Fraud Project in One Hour | 📅 Releasing Dec 25 | Dec 25 |
+| 26 | Connect AI to a 25-Year-Old ERP With No API | 📅 Releasing Dec 26 | Dec 26 |
+| 27 | Design Job-to-Candidate Ranking for 100M Listings With an LLM | 📅 Releasing Dec 27 | Dec 27 |
+| 28 | Contract Review in House Style: Prompt, RAG or Fine-Tune? | 📅 Releasing Dec 28 | Dec 28 |
+| 29 | Take an AI Pilot From 20 Users to 8,000 in Six Countries | 📅 Releasing Dec 29 | Dec 29 |
+| 30 | Design an AI Claims-Processing Agent for an Insurer | 📅 Releasing Dec 30 | Dec 30 |
+<!-- recipes:end -->
+
+## Go further
+
+- 🎓 [**Top 1% FDE Masterclass**](https://maven.com/pvergadia/fde-masterclass?promoCode=LLPEEPS250): practise discovery, scoping and storytelling live
+- 📬 [**Substack**](https://priyankavergadia.substack.com): get each new recipe as it publishes
+
+If this helps you, ⭐ the repo so others can find it.

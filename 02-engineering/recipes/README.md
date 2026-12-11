@@ -1,0 +1,72 @@
+# AI system design recipes
+
+A 30-day series. **10 of 30 recipes are out.** A new one is added every day through 30 December, and the cookbook keeps getting updated after that.
+
+Each recipe is one interview question answered in [the same seven steps](../seven-step-answer.md). Each write-up comes with a [runnable app](../../apps/README.md) that codes the same seven steps.
+
+Every recipe that is out has the full write-up.
+
+## Part 1: Knowledge systems
+
+Let people ask questions of their own data.
+
+| # | Recipe | Write-up | App |
+|---|---|---|---|
+| 01 | [Design an AI Assistant for 8,000 Field Technicians](1-knowledge-systems/01-answer-framework/README.md) | [📖 Read](1-knowledge-systems/01-answer-framework/README.md) | [▶ Run](../../apps/01-answer-framework/README.md) |
+| 02 | [Design Search and Q&A Over 10 Million Bank Documents](1-knowledge-systems/02-enterprise-search-permissions/README.md) | [📖 Read](1-knowledge-systems/02-enterprise-search-permissions/README.md) | [▶ Run](../../apps/02-enterprise-search-permissions/README.md) |
+| 03 | [Design a Telecom Support Assistant That Can Issue Credits](1-knowledge-systems/03-support-assistant-credits/README.md) | [📖 Read](1-knowledge-systems/03-support-assistant-credits/README.md) | [▶ Run](../../apps/03-support-assistant-credits/README.md) |
+| 04 | [Design a Pipeline for 200,000 Claim Documents a Day](1-knowledge-systems/04-document-extraction-review/README.md) | [📖 Read](1-knowledge-systems/04-document-extraction-review/README.md) | [▶ Run](../../apps/04-document-extraction-review/README.md) |
+| 05 | [Design Text-to-SQL in Slack for a Retailer's Sales Data](1-knowledge-systems/05-text-to-sql/README.md) | [📖 Read](1-knowledge-systems/05-text-to-sql/README.md) | [▶ Run](../../apps/05-text-to-sql/README.md) |
+| 06 | [Design RAG Ingestion That Never Quotes a Deleted Document](1-knowledge-systems/06-index-freshness/README.md) | [📖 Read](1-knowledge-systems/06-index-freshness/README.md) | [▶ Run](../../apps/06-index-freshness/README.md) |
+
+## Part 2: Agents
+
+Sandboxes, permissions, state and who approves what.
+
+| # | Recipe | Write-up | App |
+|---|---|---|---|
+| 07 | [Design a Coding Agent That Fixes Failing CI Runs](2-agents/07-coding-agent-ci/README.md) | [📖 Read](2-agents/07-coding-agent-ci/README.md) | [▶ Run](../../apps/07-coding-agent-ci/README.md) |
+| 08 | [Design a Tool Gateway Between AI Agents and 5,000 Internal Services](2-agents/08-tool-gateway/README.md) | [📖 Read](2-agents/08-tool-gateway/README.md) | [▶ Run](../../apps/08-tool-gateway/README.md) |
+| 09 | [Design an Agent That Reconciles Invoices Against Purchase Orders](2-agents/09-durable-agent-workflows/README.md) | [📖 Read](2-agents/09-durable-agent-workflows/README.md) | [▶ Run](../../apps/09-durable-agent-workflows/README.md) |
+| 10 | [Design Memory for a Sales Copilot Used by 3,000 Reps](2-agents/10-agent-memory/README.md) | [📖 Read](2-agents/10-agent-memory/README.md) | [▶ Run](../../apps/10-agent-memory/README.md) |
+| 11 | Design a Research Assistant That Writes a Cited Brief in 20 Minutes | 📅 Releasing Dec 11 | Dec 11 |
+| 12 | Design Approvals and Undo for an AI Agent That Refunds up to \$5,000 | 📅 Releasing Dec 12 | Dec 12 |
+
+## Part 3: Serving, latency and cost
+
+Gateways, GPUs, voice latency and the monthly bill.
+
+| # | Recipe | Write-up | App |
+|---|---|---|---|
+| 13 | Design One LLM Gateway for 40 Teams and 3 Model Providers | 📅 Releasing Dec 13 | Dec 13 |
+| 14 | Serve an Open-Weights Model at 2,000 Requests per Second: How Many GPUs? | 📅 Releasing Dec 14 | Dec 14 |
+| 15 | Design a Clinic Phone Agent That Replies Within 800 ms | 📅 Releasing Dec 15 | Dec 15 |
+| 16 | Cut a \$400,000-a-Month Model API Bill in Half Without a Quality Drop | 📅 Releasing Dec 16 | Dec 16 |
+| 17 | Classify and Rewrite 500 Million Product Listings in One Week | 📅 Releasing Dec 17 | Dec 17 |
+| 18 | Add AI to a SaaS Product Without Leaking Data Between 10,000 Customers | 📅 Releasing Dec 18 | Dec 18 |
+
+## Part 4: Evals, safety and governance
+
+Prove it works, and keep it from doing harm.
+
+| # | Recipe | Write-up | App |
+|---|---|---|---|
+| 19 | Design an Eval System for a Team That Ships Prompts Daily | 📅 Releasing Dec 19 | Dec 19 |
+| 20 | The Assistant Got Worse Last Week: Prove It and Find the Cause | 📅 Releasing Dec 20 | Dec 20 |
+| 21 | Design an Email Assistant That Attackers Can Email | 📅 Releasing Dec 21 | Dec 21 |
+| 22 | Draft Visit Notes From Doctor–Patient Conversations, Safely | 📅 Releasing Dec 22 | Dec 22 |
+| 23 | Decide Which AI Security Patches a Human Reviews | 📅 Releasing Dec 23 | Dec 23 |
+| 24 | Migrate 300 Prompts and 2 Million Users to a New Model | 📅 Releasing Dec 24 | Dec 24 |
+
+## Part 5: In the field
+
+Vague asks, legacy systems and the road to production.
+
+| # | Recipe | Write-up | App |
+|---|---|---|---|
+| 25 | “We Want AI”: Scope a Bank’s Fraud Project in One Hour | 📅 Releasing Dec 25 | Dec 25 |
+| 26 | Connect AI to a 25-Year-Old ERP With No API | 📅 Releasing Dec 26 | Dec 26 |
+| 27 | Design Job-to-Candidate Ranking for 100M Listings With an LLM | 📅 Releasing Dec 27 | Dec 27 |
+| 28 | Contract Review in House Style: Prompt, RAG or Fine-Tune? | 📅 Releasing Dec 28 | Dec 28 |
+| 29 | Take an AI Pilot From 20 Users to 8,000 in Six Countries | 📅 Releasing Dec 29 | Dec 29 |
+| 30 | Design an AI Claims-Processing Agent for an Insurer | 📅 Releasing Dec 30 | Dec 30 |
