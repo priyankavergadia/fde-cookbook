@@ -2,6 +2,14 @@
 
 **How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes, each with an app you can run, plus the customer skills code won't teach you.**
 
+[![Stars](https://img.shields.io/github/stars/priyankavergadia/fde-cookbook?style=for-the-badge&logo=github&color=D54852)](https://github.com/priyankavergadia/fde-cookbook/stargazers)
+![A new recipe every day in December](https://img.shields.io/badge/new_recipe-daily_in_December-4FB8BF?style=for-the-badge)
+![Apps run with no API key](https://img.shields.io/badge/apps-no_API_key_needed-4FB8BF?style=for-the-badge)
+
+**[What is an FDE?](01-what-is-an-fde/README.md)** · **[Recipes](#the-recipes)** · **[Run an app](#run-your-first-app)** · **[Soft skills](03-soft-skills/README.md)** · **[Interview prep](04-interview-prep/README.md)** · **[Roadmap](05-roadmap/README.md)**
+
+⭐ **Star the repo** to find it again when the next recipe lands.
+
 ## 👋 Why listen to me
 
 I'm **Priyanka Vergadia**. I built the outcomes-based forward deployed engineering function for GitHub Copilot, and I've led customer-facing teams for almost 15 years in tech, at Google and Microsoft. Everything in this cookbook comes from that experience.
@@ -101,5 +109,8 @@ Each recipe is an interview question, answered in seven steps, with an app that 
 
 - 🎓 [**Top 1% FDE Masterclass**](https://maven.com/pvergadia/fde-masterclass?promoCode=LLPEEPS250): practise discovery, scoping and storytelling live
 - 📬 [**Substack**](https://priyankavergadia.substack.com): get each new recipe as it publishes
+
+- 💬 [**Discussions**](https://github.com/priyankavergadia/fde-cookbook/discussions): share your answer to a recipe, or ask a question
+- 🛠️ [**Contribute**](CONTRIBUTING.md): fix a mistake or improve an app
 
 If this helps you, ⭐ the repo so others can find it.
