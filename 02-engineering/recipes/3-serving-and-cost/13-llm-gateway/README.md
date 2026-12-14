@@ -200,4 +200,4 @@ Engineering gets you the job. For the customer skills that set you apart, see [s
 
 *The interview question is a practice composite, and every number is illustrative.*
 
-[← Recipe 12](../../2-agents/12-refund-approvals-undo/README.md)
+[← Recipe 12](../../2-agents/12-refund-approvals-undo/README.md) · [Recipe 14 →](../../3-serving-and-cost/14-gpu-fleet-sizing/README.md)
