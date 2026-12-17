@@ -1,6 +1,6 @@
 # AI system design recipes
 
-A 30-day series. **15 of 30 recipes are out.** A new one is added every day through 30 December, and the cookbook keeps getting updated after that.
+A 30-day series. **16 of 30 recipes are out.** A new one is added every day through 30 December, and the cookbook keeps getting updated after that.
 
 Each recipe is one interview question answered in [the same seven steps](../seven-step-answer.md). Each write-up comes with a [runnable app](../../apps/README.md) that codes the same seven steps.
 
@@ -41,7 +41,7 @@ Gateways, GPUs, voice latency and the monthly bill.
 | 13 | [Design One LLM Gateway for 40 Teams and 3 Model Providers](3-serving-and-cost/13-llm-gateway/README.md) | [📖 Read](3-serving-and-cost/13-llm-gateway/README.md) | [▶ Run](../../apps/13-llm-gateway/README.md) |
 | 14 | [Serve an Open-Weights Model at 2,000 Requests per Second: How Many GPUs?](3-serving-and-cost/14-gpu-fleet-sizing/README.md) | [📖 Read](3-serving-and-cost/14-gpu-fleet-sizing/README.md) | [▶ Run](../../apps/14-gpu-fleet-sizing/README.md) |
 | 15 | [Design a Clinic Phone Agent That Replies Within 800 ms](3-serving-and-cost/15-voice-agent-latency/README.md) | [📖 Read](3-serving-and-cost/15-voice-agent-latency/README.md) | [▶ Run](../../apps/15-voice-agent-latency/README.md) |
-| 16 | Cut a \$400,000-a-Month Model API Bill in Half Without a Quality Drop | 📅 Releasing Dec 16 | Dec 16 |
+| 16 | [Cut a \$400,000-a-Month Model API Bill in Half Without a Quality Drop](3-serving-and-cost/16-halving-the-bill/README.md) | [📖 Read](3-serving-and-cost/16-halving-the-bill/README.md) | [▶ Run](../../apps/16-halving-the-bill/README.md) |
 | 17 | Classify and Rewrite 500 Million Product Listings in One Week | 📅 Releasing Dec 17 | Dec 17 |
 | 18 | Add AI to a SaaS Product Without Leaking Data Between 10,000 Customers | 📅 Releasing Dec 18 | Dec 18 |
 

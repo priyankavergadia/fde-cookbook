@@ -17,7 +17,7 @@ I'm **Priyanka Vergadia**. I built the outcomes-based forward deployed engineeri
 **Follow my work:** [Substack](https://priyankavergadia.substack.com) · [LinkedIn](https://www.linkedin.com/in/pvergadia/) · [Instagram](https://www.instagram.com/pvergadia) · [X](https://x.com/pvergadia) · [thecloudgirl.dev](https://thecloudgirl.dev)
 
 <!-- status:start -->
-> 📅 **A 30-day series: one new recipe and app every day, 1 to 30 December.** 15 of 30 are out now. I'll keep adding to this cookbook, so ⭐ it and check back.
+> 📅 **A 30-day series: one new recipe and app every day, 1 to 30 December.** 16 of 30 are out now. I'll keep adding to this cookbook, so ⭐ it and check back.
 <!-- status:end -->
 
 ![What makes a top 1% FDE: engineering is the tip of the iceberg, five soft skills sit under the water](assets/top-1-percent-fde-iceberg.png)
@@ -78,7 +78,7 @@ Each recipe is an interview question, answered in seven steps, with an app that 
 | 13 | [Design One LLM Gateway for 40 Teams and 3 Model Providers](02-engineering/recipes/3-serving-and-cost/13-llm-gateway/README.md) | [📖 Read](02-engineering/recipes/3-serving-and-cost/13-llm-gateway/README.md) | [▶ Run](apps/13-llm-gateway/README.md) |
 | 14 | [Serve an Open-Weights Model at 2,000 Requests per Second: How Many GPUs?](02-engineering/recipes/3-serving-and-cost/14-gpu-fleet-sizing/README.md) | [📖 Read](02-engineering/recipes/3-serving-and-cost/14-gpu-fleet-sizing/README.md) | [▶ Run](apps/14-gpu-fleet-sizing/README.md) |
 | 15 | [Design a Clinic Phone Agent That Replies Within 800 ms](02-engineering/recipes/3-serving-and-cost/15-voice-agent-latency/README.md) | [📖 Read](02-engineering/recipes/3-serving-and-cost/15-voice-agent-latency/README.md) | [▶ Run](apps/15-voice-agent-latency/README.md) |
-| 16 | Cut a \$400,000-a-Month Model API Bill in Half Without a Quality Drop | 📅 Releasing Dec 16 | Dec 16 |
+| 16 | [Cut a \$400,000-a-Month Model API Bill in Half Without a Quality Drop](02-engineering/recipes/3-serving-and-cost/16-halving-the-bill/README.md) | [📖 Read](02-engineering/recipes/3-serving-and-cost/16-halving-the-bill/README.md) | [▶ Run](apps/16-halving-the-bill/README.md) |
 | 17 | Classify and Rewrite 500 Million Product Listings in One Week | 📅 Releasing Dec 17 | Dec 17 |
 | 18 | Add AI to a SaaS Product Without Leaking Data Between 10,000 Customers | 📅 Releasing Dec 18 | Dec 18 |
 
