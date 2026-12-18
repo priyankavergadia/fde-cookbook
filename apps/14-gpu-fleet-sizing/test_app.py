@@ -70,6 +70,13 @@ class RecipeTest(unittest.TestCase):
         self.assertEqual((report["hung"], report["crossed_responses"]), (0, 0))
         self.assertGreater(report["busy"], 0)
 
+    def test_active_request_deadline_is_enforced(self):
+        gateway = Gateway([ModelServer("gpu")])
+        gateway.submit(Request("late", "secret", deadline=1))
+        result = gateway.tick(now=5)[0]
+        self.assertEqual((result.id, result.status), ("late", "error"))
+        self.assertEqual(gateway.tick(now=6), [])
+
     def test_cold_start_buffer(self):
         self.assertEqual(fleet_needed_now(1_000), 342)
         self.assertEqual(fleet_needed_now(1_000, 1), 260)

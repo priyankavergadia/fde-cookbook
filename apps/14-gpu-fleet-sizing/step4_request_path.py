@@ -66,6 +66,10 @@ class ModelServer:
             return done
         per_stream, _ = tokens_per_second(len(self.active))
         for key, entry in list(self.active.items()):
+            if now > entry[0].deadline:
+                del self.active[key]
+                done.append(Result(entry[0].id, "error", "deadline passed while running"))
+                continue
             entry[1] -= per_stream * seconds
             if entry[1] <= 0:
                 del self.active[key]
