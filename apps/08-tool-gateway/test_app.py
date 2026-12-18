@@ -61,6 +61,12 @@ class GatewayTest(unittest.TestCase):
             self.call(CREATE, {"order_id": "A-1", "amount": 4000}, approval=approval, key="k2")
         self.assertEqual(self.gw.services.writes, 0)
 
+    def test_a_boolean_cannot_fill_an_integer_argument(self):
+        with self.assertRaises(Refused):
+            self.call(CREATE, {"order_id": "A-1", "amount": True}, key="k2")
+        self.assertEqual(self.gw.services.writes, 0)
+        self.assertEqual(self.gw.audit, [])
+
     def test_retried_write_happens_once(self):
         approval = self.approval()
         first = self.call(CREATE, REFUND, approval=approval, key="k1")
