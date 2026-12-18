@@ -1,4 +1,5 @@
 """Step 6, failure modes: the store is down, and a contact leaves the customer."""
+from step3_data import mentions
 from step4_request_path import Context, load_memory, remember
 
 
@@ -26,7 +27,7 @@ class Copilot:
 
 def contact_left(store, account_id, contact, today) -> int:
     """A CRM event: retire every note about someone who no longer works there."""
-    stale = [r for r in store.active("account", account_id, today) if contact in r["value"]]
+    stale = [r for r in store.active("account", account_id, today) if mentions(r["value"], contact)]
     for row in stale:
         with store.db:
             store.db.execute("UPDATE memory SET status='superseded' WHERE id=?", (row["id"],))
