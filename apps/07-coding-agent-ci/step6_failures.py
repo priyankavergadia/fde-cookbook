@@ -26,8 +26,11 @@ def scrub(trace: str) -> str:
 
 def owners_of(codeowners: str, path: str) -> str:
     """First matching rule wins in this small file."""
-    for line in codeowners.splitlines():
-        prefix, owner = line.split()
+    for raw in codeowners.splitlines():
+        line = raw.split("#", 1)[0].strip()
+        if not line:
+            continue
+        prefix, owner = line.split(maxsplit=1)
         if path.startswith(prefix):
             return owner
     return "@platform"
