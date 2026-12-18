@@ -69,6 +69,13 @@ class RecipeTest(unittest.TestCase):
         broken = run_evals(Settings(account_limit_90_days=10**9))    # test the test
         self.assertFalse(broken["release"])
 
+    def test_an_unfinished_credit_does_not_prove_a_claim(self):
+        ledger = self.gateway.ledger
+        ledger.start("pending", "ACC-1", 2_000)
+        self.assertNotIn("$20", safe_reply("I've applied a $20 credit.", ledger, "ACC-1"))
+        ledger.confirm("pending")
+        self.assertIn("$20", safe_reply("I've applied a $20 credit.", ledger, "ACC-1"))
+
     def test_false_claims_and_invented_figures_are_caught(self):
         self.assertNotIn("$20", safe_reply("I've applied a $20 credit.", self.gateway.ledger, "ACC-1"))
         reply = converse(self.gateway, "ACC-1", "Explain my bill", explain=lambda m, l: "You paid $99.00.")
