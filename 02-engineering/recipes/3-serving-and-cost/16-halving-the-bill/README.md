@@ -194,4 +194,4 @@ Engineering gets you the job. For the customer skills that set you apart, see [s
 
 *The interview question is a practice composite, and every number is illustrative.*
 
-[← Recipe 15](../../3-serving-and-cost/15-voice-agent-latency/README.md)
+[← Recipe 15](../../3-serving-and-cost/15-voice-agent-latency/README.md) · [Recipe 17 →](../../3-serving-and-cost/17-batch-pipeline/README.md)
