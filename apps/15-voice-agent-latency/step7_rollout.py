@@ -21,6 +21,7 @@ class Switchboard:
 
     def route(self, clinic: str, caller_said: str = "") -> str:
         """Saying "front desk" or pressing 0 always reaches a person."""
-        if clinic not in self.agent_on or caller_said.lower() in ("0", "front desk"):
+        said = caller_said.strip(" .!?,").lower()
+        if clinic not in self.agent_on or said in ("0", "front desk"):
             return "front desk"
         return "agent"
