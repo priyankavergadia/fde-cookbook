@@ -7,7 +7,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from step2_numbers import estimate, should_split
 from step3_data import SOURCES, FindingStore, Source
-from step4_request_path import RESEARCH_CUTOFF, check, run
+from step4_request_path import RESEARCH_CUTOFF, check, read_source, run
 from step5_evals import run_evals
 from step6_failures import Admission
 from step7_rollout import next_stage
@@ -23,6 +23,12 @@ class ResearchTest(unittest.TestCase):
         self.assertEqual(n["usd_per_brief"], 7.95)
         self.assertEqual(n["tokens_small_question_six_agents"], 570_000)
         self.assertFalse(should_split(3, True))
+
+    def test_reader_keeps_a_final_sentence_without_a_full_stop(self):
+        source = Source("northwind", "financials", "Revenue was 48 million dollars")
+        self.assertEqual(read_source(source), [
+            {"claim": "Revenue was 48 million dollars", "quote": "Revenue was 48 million dollars"},
+        ])
 
     def test_invented_quote_is_rejected(self):
         store = FindingStore(SOURCES)
