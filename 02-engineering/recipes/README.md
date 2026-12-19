@@ -1,6 +1,6 @@
 # AI system design recipes
 
-A 30-day series. **18 of 30 recipes are out.** A new one is added every day through 30 December, and the cookbook keeps getting updated after that.
+A 30-day series. **19 of 30 recipes are out.** A new one is added every day through 30 December, and the cookbook keeps getting updated after that.
 
 Each recipe is one interview question answered in [the same seven steps](../seven-step-answer.md). Each write-up comes with a [runnable app](../../apps/README.md) that codes the same seven steps.
 
@@ -51,7 +51,7 @@ Prove it works, and keep it from doing harm.
 
 | # | Recipe | Write-up | App |
 |---|---|---|---|
-| 19 | Design an Eval System for a Team That Ships Prompts Daily | 📅 Releasing Dec 19 | Dec 19 |
+| 19 | [Design an Eval System for a Team That Ships Prompts Daily](4-evals-and-safety/19-eval-system/README.md) | [📖 Read](4-evals-and-safety/19-eval-system/README.md) | [▶ Run](../../apps/19-eval-system/README.md) |
 | 20 | The Assistant Got Worse Last Week: Prove It and Find the Cause | 📅 Releasing Dec 20 | Dec 20 |
 | 21 | Design an Email Assistant That Attackers Can Email | 📅 Releasing Dec 21 | Dec 21 |
 | 22 | Draft Visit Notes From Doctor–Patient Conversations, Safely | 📅 Releasing Dec 22 | Dec 22 |

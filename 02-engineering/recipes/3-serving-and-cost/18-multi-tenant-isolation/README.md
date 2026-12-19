@@ -196,4 +196,4 @@ Engineering gets you the job. For the customer skills that set you apart, see [s
 
 *The interview question is a practice composite, and every number is illustrative.*
 
-[← Recipe 17](../../3-serving-and-cost/17-batch-pipeline/README.md)
+[← Recipe 17](../../3-serving-and-cost/17-batch-pipeline/README.md) · [Recipe 19 →](../../4-evals-and-safety/19-eval-system/README.md)
