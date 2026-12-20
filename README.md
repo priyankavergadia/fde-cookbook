@@ -17,7 +17,7 @@ I'm **Priyanka Vergadia**. I built the outcomes-based forward deployed engineeri
 **Follow my work:** [Substack](https://priyankavergadia.substack.com) · [LinkedIn](https://www.linkedin.com/in/pvergadia/) · [Instagram](https://www.instagram.com/pvergadia) · [X](https://x.com/pvergadia) · [thecloudgirl.dev](https://thecloudgirl.dev)
 
 <!-- status:start -->
-> 📅 **A 30-day series: one new recipe and app every day, 1 to 30 December.** 19 of 30 are out now. I'll keep adding to this cookbook, so ⭐ it and check back.
+> 📅 **A 30-day series: one new recipe and app every day, 1 to 30 December.** 20 of 30 are out now. I'll keep adding to this cookbook, so ⭐ it and check back.
 <!-- status:end -->
 
 ![What makes a top 1% FDE: engineering is the tip of the iceberg, five soft skills sit under the water](assets/top-1-percent-fde-iceberg.png)
@@ -87,7 +87,7 @@ Each recipe is an interview question, answered in seven steps, with an app that 
 | # | Recipe | Write-up | App |
 |---|---|---|---|
 | 19 | [Design an Eval System for a Team That Ships Prompts Daily](02-engineering/recipes/4-evals-and-safety/19-eval-system/README.md) | [📖 Read](02-engineering/recipes/4-evals-and-safety/19-eval-system/README.md) | [▶ Run](apps/19-eval-system/README.md) |
-| 20 | The Assistant Got Worse Last Week: Prove It and Find the Cause | 📅 Releasing Dec 20 | Dec 20 |
+| 20 | [The Assistant Got Worse Last Week: Prove It and Find the Cause](02-engineering/recipes/4-evals-and-safety/20-llm-observability/README.md) | [📖 Read](02-engineering/recipes/4-evals-and-safety/20-llm-observability/README.md) | [▶ Run](apps/20-llm-observability/README.md) |
 | 21 | Design an Email Assistant That Attackers Can Email | 📅 Releasing Dec 21 | Dec 21 |
 | 22 | Draft Visit Notes From Doctor–Patient Conversations, Safely | 📅 Releasing Dec 22 | Dec 22 |
 | 23 | Decide Which AI Security Patches a Human Reviews | 📅 Releasing Dec 23 | Dec 23 |

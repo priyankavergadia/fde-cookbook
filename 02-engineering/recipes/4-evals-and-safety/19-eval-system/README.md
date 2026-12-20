@@ -182,4 +182,4 @@ Engineering gets you the job. For the customer skills that set you apart, see [s
 
 *The interview question is a practice composite, and every number is illustrative.*
 
-[← Recipe 18](../../3-serving-and-cost/18-multi-tenant-isolation/README.md)
+[← Recipe 18](../../3-serving-and-cost/18-multi-tenant-isolation/README.md) · [Recipe 20 →](../../4-evals-and-safety/20-llm-observability/README.md)
