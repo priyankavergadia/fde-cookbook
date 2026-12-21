@@ -198,4 +198,4 @@ Engineering gets you the job. For the customer skills that set you apart, see [s
 
 *The interview question is a practice composite, and every number is illustrative.*
 
-[← Recipe 19](../../4-evals-and-safety/19-eval-system/README.md)
+[← Recipe 19](../../4-evals-and-safety/19-eval-system/README.md) · [Recipe 21 →](../../4-evals-and-safety/21-prompt-injection-email/README.md)
