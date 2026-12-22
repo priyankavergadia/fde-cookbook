@@ -186,4 +186,4 @@ Engineering gets you the job. For the customer skills that set you apart, see [s
 
 *The interview question is a practice composite, and every number is illustrative.*
 
-[← Recipe 20](../../4-evals-and-safety/20-llm-observability/README.md)
+[← Recipe 20](../../4-evals-and-safety/20-llm-observability/README.md) · [Recipe 22 →](../../4-evals-and-safety/22-regulated-deployment/README.md)
