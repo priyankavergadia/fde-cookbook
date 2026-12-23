@@ -110,8 +110,9 @@ class Gateway:
             self.record("denied", user, agent, name, args, reason=reason)
             raise Refused(reason)
         tool = self.registry.tools[name]
-        if set(args) != set(tool.args) or any(not isinstance(args[a], t)
-                                              for a, t in tool.args.items()):
+        if set(args) != set(tool.args) or any(
+                not isinstance(args[a], t) or (t is int and isinstance(args[a], bool))
+                for a, t in tool.args.items()):
             raise Refused("arguments do not match the schema")
         if tool.risk == "write":
             if key is None:
