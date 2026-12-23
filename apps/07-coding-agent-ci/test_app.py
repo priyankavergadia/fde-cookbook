@@ -9,7 +9,7 @@ from step2_numbers import estimate
 from step3_data import HOST_SECRETS, REPO, Broker, Sandbox, check_policy
 from step4_request_path import MAX_CALLS, Failure, Triage, agent_loop, handle, verify
 from step5_evals import CHEATS, FIX, INJECTIONS, run_evals, scripted
-from step6_failures import approved, may_open, scrub
+from step6_failures import approved, may_open, owners_of, scrub
 from step7_rollout import Switches, gate
 
 
@@ -78,6 +78,11 @@ class RecipeTest(unittest.TestCase):
         self.assertEqual(triage.sort(Failure(log="No space left on device")), "infrastructure")
         self.assertEqual(triage.sort(Failure(branch="agent/x")), "agent branch")
         self.assertEqual([triage.sort(Failure()) for _ in range(3)], ["queue", "queue", "attempt limit"])
+
+    def test_codeowners_allows_comments_and_blank_lines(self):
+        rules = "# teams\n\nsrc/billing/ @payments\nsrc/ @shop # web\n"
+        self.assertEqual(owners_of(rules, "src/cart.py"), "@shop")
+        self.assertEqual(owners_of(rules, "src/billing/invoice.py"), "@payments")
 
     def test_review_rules(self):
         self.assertFalse(may_open(Failure(), REPO, open_for_team=5)[0])
