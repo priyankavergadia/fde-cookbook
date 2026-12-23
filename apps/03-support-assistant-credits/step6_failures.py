@@ -10,7 +10,7 @@ CLAIM = re.compile(r"\b(credited|refunded|applied a|i've applied)\b", re.IGNOREC
 
 def safe_reply(model_text: str, ledger, account: str) -> str:
     """Block any sentence that claims a credit when the ledger shows none."""
-    if CLAIM.search(model_text) and ledger.total(account) == 0:
+    if CLAIM.search(model_text) and ledger.total(account, executed_only=True) == 0:
         return "I haven't made any change to your account. A person can look at it for you."
     return model_text
 
