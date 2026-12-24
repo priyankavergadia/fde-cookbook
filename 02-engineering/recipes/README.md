@@ -1,6 +1,6 @@
 # AI system design recipes
 
-A 30-day series. **23 of 30 recipes are out.** A new one is added every day through 30 December, and the cookbook keeps getting updated after that.
+A 30-day series. **24 of 30 recipes are out.** A new one is added every day through 30 December, and the cookbook keeps getting updated after that.
 
 Each recipe is one interview question answered in [the same seven steps](../seven-step-answer.md). Each write-up comes with a [runnable app](../../apps/README.md) that codes the same seven steps.
 
@@ -56,7 +56,7 @@ Prove it works, and keep it from doing harm.
 | 21 | [Design an Email Assistant That Attackers Can Email](4-evals-and-safety/21-prompt-injection-email/README.md) | [📖 Read](4-evals-and-safety/21-prompt-injection-email/README.md) | [▶ Run](../../apps/21-prompt-injection-email/README.md) |
 | 22 | [Draft Visit Notes From Doctor–Patient Conversations, Safely](4-evals-and-safety/22-regulated-deployment/README.md) | [📖 Read](4-evals-and-safety/22-regulated-deployment/README.md) | [▶ Run](../../apps/22-regulated-deployment/README.md) |
 | 23 | [Decide Which AI Security Patches a Human Reviews](4-evals-and-safety/23-agent-patch-checks/README.md) | [📖 Read](4-evals-and-safety/23-agent-patch-checks/README.md) | [▶ Run](../../apps/23-agent-patch-checks/README.md) |
-| 24 | Migrate 300 Prompts and 2 Million Users to a New Model | 📅 Releasing Dec 24 | Dec 24 |
+| 24 | [Migrate 300 Prompts and 2 Million Users to a New Model](4-evals-and-safety/24-model-migration/README.md) | [📖 Read](4-evals-and-safety/24-model-migration/README.md) | [▶ Run](../../apps/24-model-migration/README.md) |
 
 ## Part 5: In the field
 
