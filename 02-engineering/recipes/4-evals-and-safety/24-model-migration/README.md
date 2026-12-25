@@ -200,4 +200,4 @@ Engineering gets you the job. For the customer skills that set you apart, see [s
 
 *The interview question is a practice composite, and every number is illustrative.*
 
-[← Recipe 23](../../4-evals-and-safety/23-agent-patch-checks/README.md)
+[← Recipe 23](../../4-evals-and-safety/23-agent-patch-checks/README.md) · [Recipe 25 →](../../5-in-the-field/25-vague-ask-scope/README.md)

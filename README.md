@@ -17,7 +17,7 @@ I'm **Priyanka Vergadia**. I built the outcomes-based forward deployed engineeri
 **Follow my work:** [Substack](https://priyankavergadia.substack.com) · [LinkedIn](https://www.linkedin.com/in/pvergadia/) · [Instagram](https://www.instagram.com/pvergadia) · [X](https://x.com/pvergadia) · [thecloudgirl.dev](https://thecloudgirl.dev)
 
 <!-- status:start -->
-> 📅 **A 30-day series: one new recipe and app every day, 1 to 30 December.** 24 of 30 are out now. I'll keep adding to this cookbook, so ⭐ it and check back.
+> 📅 **A 30-day series: one new recipe and app every day, 1 to 30 December.** 25 of 30 are out now. I'll keep adding to this cookbook, so ⭐ it and check back.
 <!-- status:end -->
 
 ![What makes a top 1% FDE: engineering is the tip of the iceberg, five soft skills sit under the water](assets/top-1-percent-fde-iceberg.png)
@@ -97,7 +97,7 @@ Each recipe is an interview question, answered in seven steps, with an app that 
 
 | # | Recipe | Write-up | App |
 |---|---|---|---|
-| 25 | “We Want AI”: Scope a Bank’s Fraud Project in One Hour | 📅 Releasing Dec 25 | Dec 25 |
+| 25 | [“We Want AI”: Scope a Bank’s Fraud Project in One Hour](02-engineering/recipes/5-in-the-field/25-vague-ask-scope/README.md) | [📖 Read](02-engineering/recipes/5-in-the-field/25-vague-ask-scope/README.md) | [▶ Run](apps/25-vague-ask-scope/README.md) |
 | 26 | Connect AI to a 25-Year-Old ERP With No API | 📅 Releasing Dec 26 | Dec 26 |
 | 27 | Design Job-to-Candidate Ranking for 100M Listings With an LLM | 📅 Releasing Dec 27 | Dec 27 |
 | 28 | Contract Review in House Style: Prompt, RAG or Fine-Tune? | 📅 Releasing Dec 28 | Dec 28 |

@@ -1,6 +1,6 @@
 # AI system design recipes
 
-A 30-day series. **24 of 30 recipes are out.** A new one is added every day through 30 December, and the cookbook keeps getting updated after that.
+A 30-day series. **25 of 30 recipes are out.** A new one is added every day through 30 December, and the cookbook keeps getting updated after that.
 
 Each recipe is one interview question answered in [the same seven steps](../seven-step-answer.md). Each write-up comes with a [runnable app](../../apps/README.md) that codes the same seven steps.
 
@@ -64,7 +64,7 @@ Vague asks, legacy systems and the road to production.
 
 | # | Recipe | Write-up | App |
 |---|---|---|---|
-| 25 | “We Want AI”: Scope a Bank’s Fraud Project in One Hour | 📅 Releasing Dec 25 | Dec 25 |
+| 25 | [“We Want AI”: Scope a Bank’s Fraud Project in One Hour](5-in-the-field/25-vague-ask-scope/README.md) | [📖 Read](5-in-the-field/25-vague-ask-scope/README.md) | [▶ Run](../../apps/25-vague-ask-scope/README.md) |
 | 26 | Connect AI to a 25-Year-Old ERP With No API | 📅 Releasing Dec 26 | Dec 26 |
 | 27 | Design Job-to-Candidate Ranking for 100M Listings With an LLM | 📅 Releasing Dec 27 | Dec 27 |
 | 28 | Contract Review in House Style: Prompt, RAG or Fine-Tune? | 📅 Releasing Dec 28 | Dec 28 |
