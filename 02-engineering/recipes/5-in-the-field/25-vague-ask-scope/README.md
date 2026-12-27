@@ -202,4 +202,4 @@ Engineering gets you the job. For the customer skills that set you apart, see [s
 
 *The interview question is a practice composite, and every number is illustrative.*
 
-[← Recipe 24](../../4-evals-and-safety/24-model-migration/README.md)
+[← Recipe 24](../../4-evals-and-safety/24-model-migration/README.md) · [Recipe 26 →](../../5-in-the-field/26-legacy-erp/README.md)
