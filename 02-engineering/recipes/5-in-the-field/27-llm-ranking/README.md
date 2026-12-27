@@ -1,6 +1,6 @@
 # Recipe 27: Design Job-to-Candidate Ranking for 100M Listings With an LLM
 
-[All recipes](../../README.md) · In the field
+[All recipes](../../README.md) · In the field · [Also on Substack](https://priyankavergadia.substack.com/p/design-job-to-candidate-ranking-for)
 
 **▶ [Run the app for this recipe](../../../../apps/27-llm-ranking/README.md)** · all seven steps in code
 
