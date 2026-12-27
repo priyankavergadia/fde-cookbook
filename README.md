@@ -17,7 +17,7 @@ I'm **Priyanka Vergadia**. I built the outcomes-based forward deployed engineeri
 **Follow my work:** [Substack](https://priyankavergadia.substack.com) · [LinkedIn](https://www.linkedin.com/in/pvergadia/) · [Instagram](https://www.instagram.com/pvergadia) · [X](https://x.com/pvergadia) · [thecloudgirl.dev](https://thecloudgirl.dev)
 
 <!-- status:start -->
-> 📅 **A 30-day series: one new recipe and app every day, 1 to 30 December.** 26 of 30 are out now. I'll keep adding to this cookbook, so ⭐ it and check back.
+> 📅 **A 30-day series: one new recipe and app every day, 1 to 30 December.** 30 of 30 are out now. I'll keep updating this cookbook, so ⭐ it and check back.
 <!-- status:end -->
 
 ![What makes a top 1% FDE: engineering is the tip of the iceberg, five soft skills sit under the water](assets/top-1-percent-fde-iceberg.png)
@@ -99,10 +99,10 @@ Each recipe is an interview question, answered in seven steps, with an app that 
 |---|---|---|---|
 | 25 | [“We Want AI”: Scope a Bank’s Fraud Project in One Hour](02-engineering/recipes/5-in-the-field/25-vague-ask-scope/README.md) | [📖 Read](02-engineering/recipes/5-in-the-field/25-vague-ask-scope/README.md) | [▶ Run](apps/25-vague-ask-scope/README.md) |
 | 26 | [Connect AI to a 25-Year-Old ERP With No API](02-engineering/recipes/5-in-the-field/26-legacy-erp/README.md) | [📖 Read](02-engineering/recipes/5-in-the-field/26-legacy-erp/README.md) | [▶ Run](apps/26-legacy-erp/README.md) |
-| 27 | Design Job-to-Candidate Ranking for 100M Listings With an LLM | 📅 Releasing Dec 27 | Dec 27 |
-| 28 | Contract Review in House Style: Prompt, RAG or Fine-Tune? | 📅 Releasing Dec 28 | Dec 28 |
-| 29 | Take an AI Pilot From 20 Users to 8,000 in Six Countries | 📅 Releasing Dec 29 | Dec 29 |
-| 30 | Design an AI Claims-Processing Agent for an Insurer | 📅 Releasing Dec 30 | Dec 30 |
+| 27 | [Design Job-to-Candidate Ranking for 100M Listings With an LLM](02-engineering/recipes/5-in-the-field/27-llm-ranking/README.md) | [📖 Read](02-engineering/recipes/5-in-the-field/27-llm-ranking/README.md) | [▶ Run](apps/27-llm-ranking/README.md) |
+| 28 | [Contract Review in House Style: Prompt, RAG or Fine-Tune?](02-engineering/recipes/5-in-the-field/28-prompt-rag-finetune/README.md) | [📖 Read](02-engineering/recipes/5-in-the-field/28-prompt-rag-finetune/README.md) | [▶ Run](apps/28-prompt-rag-finetune/README.md) |
+| 29 | [Take an AI Pilot From 20 Users to 8,000 in Six Countries](02-engineering/recipes/5-in-the-field/29-pilot-to-production/README.md) | [📖 Read](02-engineering/recipes/5-in-the-field/29-pilot-to-production/README.md) | [▶ Run](apps/29-pilot-to-production/README.md) |
+| 30 | [Design an AI Claims-Processing Agent for an Insurer](02-engineering/recipes/5-in-the-field/30-capstone-claims-agent/README.md) | [📖 Read](02-engineering/recipes/5-in-the-field/30-capstone-claims-agent/README.md) | [▶ Run](apps/30-capstone-claims-agent/README.md) |
 <!-- recipes:end -->
 
 ## Go further

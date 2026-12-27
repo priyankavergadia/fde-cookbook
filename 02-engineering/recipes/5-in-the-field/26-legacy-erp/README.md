@@ -196,4 +196,4 @@ Engineering gets you the job. For the customer skills that set you apart, see [s
 
 *The interview question is a practice composite, and every number is illustrative.*
 
-[← Recipe 25](../../5-in-the-field/25-vague-ask-scope/README.md)
+[← Recipe 25](../../5-in-the-field/25-vague-ask-scope/README.md) · [Recipe 27 →](../../5-in-the-field/27-llm-ranking/README.md)
