@@ -1,6 +1,6 @@
 # Recipe 28: Contract Review in House Style: Prompt, RAG or Fine-Tune?
 
-[All recipes](../../README.md) · In the field
+[All recipes](../../README.md) · In the field · [Also on Substack](https://priyankavergadia.substack.com/p/contract-review-in-house-style-prompt)
 
 **▶ [Run the app for this recipe](../../../../apps/28-prompt-rag-finetune/README.md)** · all seven steps in code
 
