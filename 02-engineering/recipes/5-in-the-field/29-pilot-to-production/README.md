@@ -1,6 +1,6 @@
 # Recipe 29: Take an AI Pilot From 20 Users to 8,000 in Six Countries
 
-[All recipes](../../README.md) · In the field
+[All recipes](../../README.md) · In the field · [Also on Substack](https://priyankavergadia.substack.com/p/take-an-ai-pilot-from-20-users-to)
 
 **▶ [Run the app for this recipe](../../../../apps/29-pilot-to-production/README.md)** · all seven steps in code
 
