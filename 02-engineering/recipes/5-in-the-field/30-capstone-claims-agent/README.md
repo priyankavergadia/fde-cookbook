@@ -1,6 +1,6 @@
 # Recipe 30: Design an AI Claims-Processing Agent for an Insurer
 
-[All recipes](../../README.md) · In the field
+[All recipes](../../README.md) · In the field · [Also on Substack](https://priyankavergadia.substack.com/p/design-an-ai-claims-processing-agent)
 
 **▶ [Run the app for this recipe](../../../../apps/30-capstone-claims-agent/README.md)** · all seven steps in code
 
