@@ -54,12 +54,18 @@ class Ledger:
     def confirm(self, key):
         self.db.execute("UPDATE actions SET state='executed' WHERE key=?", (key,))
 
-    def total(self, account=None) -> int:
+    def total(self, account=None, executed_only=False) -> int:
         # The demo ledger is new, so everything in it is inside today and the last 90 days.
-        sql, args = "SELECT COALESCE(SUM(cents),0) FROM actions", ()
+        where, args = [], []
         if account:
-            sql, args = sql + " WHERE account=?", (account,)
-        return self.db.execute(sql, args).fetchone()[0]
+            where.append("account=?")
+            args.append(account)
+        if executed_only:
+            where.append("state='executed'")
+        sql = "SELECT COALESCE(SUM(cents),0) FROM actions"
+        if where:
+            sql += " WHERE " + " AND ".join(where)
+        return self.db.execute(sql, tuple(args)).fetchone()[0]
 
 
 def decide(billing, ledger, settings, account, line_id, reason) -> Decision:
