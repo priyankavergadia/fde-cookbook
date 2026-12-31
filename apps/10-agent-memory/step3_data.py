@@ -4,6 +4,7 @@ Facts have a key, so a new value replaces the old one instead of piling up.
 The scope id is part of every query, so one account's rows cannot come back for another.
 """
 import json
+import re
 import sqlite3
 
 LIFETIME_DAYS = {"deal": 90, "fact": 365, "episode": 180, "preference": None}
@@ -28,6 +29,11 @@ def named_account(text: str, crm=CRM):
             if name.lower() in text.lower():
                 return account_id
     return None
+
+
+def mentions(text: str, name: str) -> bool:
+    """A whole name in any case, so Ann does not match Hannah or planning."""
+    return bool(re.search(rf"(?<!\w){re.escape(name)}(?!\w)", text, re.IGNORECASE))
 
 
 class MemoryStore:
@@ -62,9 +68,11 @@ class MemoryStore:
             self.db.execute("DELETE FROM memory WHERE id=?", (memory_id,))
 
     def delete_person(self, name) -> int:
+        ids = [r["id"] for r in self.db.execute("SELECT id, value FROM memory")
+               if mentions(r["value"], name)]
         with self.db:
-            return self.db.execute("DELETE FROM memory WHERE value LIKE ?",
-                                   (f"%{name}%",)).rowcount
+            self.db.executemany("DELETE FROM memory WHERE id=?", [(i,) for i in ids])
+        return len(ids)
 
     def purge_version(self, version) -> int:
         """Undo a bad extractor release."""

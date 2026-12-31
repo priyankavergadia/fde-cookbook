@@ -84,6 +84,14 @@ class MemoryTest(unittest.TestCase):
         self.store.write("account", "acct-acme", "route", "Go through Dana", "fact", "rep", 2)
         self.assertEqual(contact_left(self.store, "acct-acme", "Dana", 3), 1)
 
+    def test_erasing_a_person_matches_whole_names_in_any_case(self):
+        self.store.write("account", "acct-acme", "owner", "dana runs procurement", "fact", "rep", 2)
+        self.store.write("account", "acct-acme", "hire", "Hannah runs sales", "fact", "rep", 2)
+        self.assertEqual(self.store.delete_person("Ann"), 0)
+        self.assertEqual(self.store.delete_person("Dana"), 1)
+        self.assertEqual(self.store.delete_person("dana"), 0)
+        self.assertEqual(contact_left(self.store, "acct-acme", "Hannah", 3), 1)
+
     def test_writes_queue_while_store_is_down(self):
         copilot = Copilot(self.store)
         copilot.up = False
