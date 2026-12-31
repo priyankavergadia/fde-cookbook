@@ -106,7 +106,8 @@ class RecipeTest(unittest.TestCase):
         self.assertEqual(next_stage("daytime overflow", False), "daytime overflow")
         board = Switchboard()
         board.agent_on.add("north")
-        self.assertEqual(board.route("north", "front desk"), "front desk")
+        for said in ("front desk", "Front desk.", " 0! "):
+            self.assertEqual(board.route("north", said), "front desk")
         self.assertEqual(board.route("south"), "front desk")
 
 
